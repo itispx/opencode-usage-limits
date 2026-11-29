@@ -1,0 +1,38 @@
+{
+  "name": "opencode-usage-limits",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenCode TUI plugin: OpenCode Go usage limits (5-hour, weekly, monthly) as a /usage card.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itispx/opencode-usage-limits.git"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui-plugin",
+    "usage",
+    "limits",
+    "quota"
+  ],
+  "exports": {
+    "./tui": "./tui.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@opencode/client": "2.4.2",
+    "@opencode/plugin": "2.4.2",
+    "@opentui/core": "0.9.9",
+    "@opentui/solid": "0.9.9",
+    "@types/node": "^25.6.1",
+    "solid-js": "1.9.12",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

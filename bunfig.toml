@@ -1,0 +1,3 @@
+# Only needed for the optional headless render check (scripts/render-smoke.tsx).
+# OpenCode itself loads this preload for plugins at runtime.
+preload = ["@opentui/solid/preload"]

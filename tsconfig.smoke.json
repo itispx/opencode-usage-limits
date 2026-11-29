@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": ".smoke",
+    "jsx": "react-jsx",
+    "rewriteRelativeImportExtensions": true,
+    "module": "nodenext",
+    "moduleResolution": "nodenext"
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "scripts/render-smoke.tsx",
+    "scripts/sidebar-smoke.tsx",
+    "scripts/plugin-smoke.tsx"
+  ]
+}
