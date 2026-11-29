@@ -140,3 +140,7 @@ $env:BUN_BE_BUN = "1"
   convention rather than a slot path.
 - The endpoint is marked experimental upstream; `loadLimits` detects a missing
   `client.usage.limits` and shows a version message instead of failing.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
